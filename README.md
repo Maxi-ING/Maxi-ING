@@ -1,97 +1,188 @@
+<!-- ============================================================ -->
+<!-- 🧾 ENCABEZADO / HEADER                                       -->
+<!-- ============================================================ -->
+<div align="center">
+
 <picture>
   <source media="(max-width: 600px)" srcset="./assets/portada-movil.svg">
   <img src="./assets/portada.svg" width="100%" alt="Max Huaman Tocto · Analista de datos y Business Intelligence en Lima, Perú · SQL, Power BI, Excel y Python">
 </picture>
 
-<p align="center">
-  <a href="https://paginaweb-max.vercel.app/"><strong>Portafolio</strong></a> &nbsp;·&nbsp;
-  <a href="https://paginaweb-max.vercel.app/reclutador/"><strong>Perfil y CV</strong></a> &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/max-huaman-data/">LinkedIn</a> &nbsp;·&nbsp;
-  <a href="mailto:htmaximo3904@gmail.com">Correo</a>
-</p>
+<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=500&pause=1000&color=6366F1&center=true&vCenter=true&width=650&lines=Transformando+datos+en+decisiones;SQL+%7C+Excel+%7C+Power+Query+%7C+Power+BI;Siempre+aprendiendo+algo+nuevo" alt="Typing SVG" />
 
-## ¡Hola, soy Max HT! 👋
+<br/>
 
-Estudio **Ingeniería de Sistemas e Informática** en la Universidad Tecnológica del Perú (UTP). Busco prácticas o mi primera posición como **analista de datos**.
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/max-huaman-data)
+[![Portafolio](https://img.shields.io/badge/Portafolio-6366F1?style=for-the-badge&logo=notion&logoColor=white)](https://flower-jasmine-a3b.notion.site/Max-Huaman-Tocto-Data-Analyst-3bf711ab61248075a6bec2a8087d1862?source=copy_link)
+[![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:htmaximo3904@gmail.com)
 
-Me gusta partir de una pregunta de negocio y comprobar la respuesta con los registros originales. Preparo los datos con **Excel y Power Query**, comparo resultados con **SQL** y diseño dashboards en **Power BI** para explicar qué encontré y qué conviene revisar.
+</div>
 
-## Proyectos destacados
+<br/>
 
-### [NexaMart](https://github.com/Maxi-ING/Project-Nexamart) · ¿Por qué Singapur vendió más que Sídney?
+## 👤 Sobre mí
 
-Analicé **757 registros simulados** de cuatro tiendas con diez consultas en MySQL. Comparé productos, vendedores y devoluciones. Los artículos deportivos explicaron el **65,46 % de la diferencia de ventas netas** entre Singapur y Sídney.
+Tengo formación en **Ingeniería de Sistemas e Informática**, con enfoque en análisis de datos y Business Intelligence. Desarrollo proyectos con **SQL, Excel, Power Query y Power BI** para preparar información, analizar ventas y comunicar hallazgos de negocio.
 
-[![Con 37 compras deportivas por tienda, Singapur vendió 8.993,50 netos y Sídney 3.304,51. La categoría aportó el 65,46 % de la diferencia total de ventas netas.](./assets/nexamart.svg)](https://github.com/Maxi-ING/Project-Nexamart/blob/main/data/resultados/mezcla_categorias.csv)
+- 📊 **Preparación de datos:** limpieza, validación y transformación con Excel y Power Query.
+- 🔎 **Análisis:** consultas SQL para comparar resultados e identificar hallazgos relevantes.
+- 📈 **Comunicación:** dashboards con Power BI y DAX, acompañados de explicaciones sobre qué encontré y qué conviene revisar.
+- 💻 Complemento mi enfoque en datos con desarrollo **backend y frontend**.
+- 💼 Busco prácticas o una posición inicial como **Analista de Datos**.
 
-Cada tienda registró **37 compras deportivas**. Para entender la diferencia, comparé el importe por compra y las devoluciones. Antes de cambiar el surtido de Sídney, compararía los modelos vendidos y las unidades por pedido.
+**Habilidades aplicadas en mis proyectos de datos**
 
-[Ver las 10 consultas SQL](https://github.com/Maxi-ING/Project-Nexamart/blob/main/sql/consultas_analiticas.sql) · [Explorar los resultados](https://github.com/Maxi-ING/Project-Nexamart/blob/main/data/resultados/mezcla_categorias.csv) · [Ver el dashboard](https://github.com/Maxi-ING/Project-Nexamart/blob/main/capturas/06_resumen_ejecutivo.png)
+- **SQL y MySQL:** JOINs, CTEs, subconsultas, funciones de ventana, agregaciones y modelado relacional.
+- **Excel y Power Query:** limpieza, transformación y validación de datos; consultas en lenguaje M.
+- **Power BI y DAX:** dashboards e indicadores clave de rendimiento (KPIs).
+- **Git y GitHub:** organización del código y documentación de los proyectos.
 
-### [ETL y calidad de datos](https://github.com/Maxi-ING/Proyect-ETL-VENTAS) · ¿Qué ventas incluiría en el reporte?
+**Conocimientos complementarios:** Python, SQL Server, PostgreSQL y Tableau. Las tecnologías de desarrollo web complementan mi formación en sistemas.
 
-De **12.575 transacciones simuladas**, validé **11.971** y separé **604** para revisión. Con Excel y Power Query recuperé 609 precios unitarios a partir del importe y la cantidad. Dejé registrado el origen de cada corrección para poder repetir el proceso.
+<br/>
 
-[Ver la transformación en lenguaje M](https://github.com/Maxi-ING/Proyect-ETL-VENTAS/blob/main/power-query/Ventas_Transformadas.pq) · [Revisar los controles de calidad](https://github.com/Maxi-ING/Proyect-ETL-VENTAS/blob/main/analisis/diagnostico.json)
+## 📌 Proyectos destacados
 
-### [Dashboard comercial](https://github.com/Maxi-ING/Dashboard-comercial) · ¿Cómo pagan los clientes?
+Proyectos que muestran cómo preparo datos, respondo preguntas de negocio y presento resultados para apoyar decisiones.
 
-Analicé **240 pedidos** con MySQL, Power BI y DAX. Las compras con tarjeta de crédito representaron el **63,51 % del importe vendido**. El panel permite comparar ese resultado por región y explorar las ventas por mes y categoría.
+| Proyecto | Qué aporta | Tecnologías |
+| --- | --- | --- |
+| **[NexaMart — Análisis comercial](https://github.com/Maxi-ING/Project-Nexamart)** | Diez consultas SQL para comparar tiendas, productos y vendedores, con respuestas comerciales y un dashboard para explorar decisiones. | SQL · MySQL · Power BI · DAX |
+| **[ETL y calidad de datos de ventas](https://github.com/Maxi-ING/Proyect-ETL-VENTAS)** | Preparación de **12.575 transacciones**: **11.971 ventas válidas** y **604 casos para revisión**, mediante reglas de limpieza reproducibles. | Excel · Power Query · M |
+| **[Dashboard comercial y control de ventas](https://github.com/Maxi-ING/Dashboard-comercial)** | Seguimiento de **240 pedidos**, con indicadores y comparaciones por categoría, región, método de pago y mes. | Power BI · DAX · MySQL |
+<!-- --- **[Segmentación de clientes con Python](https://github.com/Maxi-ING/ClasificacionClientes/tree/dev)** | Análisis de **4.335 clientes**: el **34 % concentra el 82,1 % de las ventas brutas**, con segmentos y recomendaciones de recompra y fidelización. | Python · pandas · scikit-learn · Streamlit | --- -->
 
-[Ver el dashboard de ventas](https://github.com/Maxi-ING/Dashboard-comercial/blob/main/dashboardvista.png) · [Consultar el modelo y los indicadores](https://github.com/Maxi-ING/Dashboard-comercial#cómo-preparé-el-análisis)
+<br/>
 
-## Cómo trabajo con los datos
+## 🧰 Tecnologías y herramientas
 
-- **Excel y Power Query** · Limpio y valido los registros. Uso lenguaje M para repetir las transformaciones cuando cambia la fuente.
-- **SQL y MySQL** · Combino tablas con JOIN, organizo consultas con CTE y uso funciones de ventana para comparar posiciones dentro de cada grupo.
-- **Python y pandas** · Exploro el comportamiento de compra y comparo qué clientes vuelven a comprar.
-- **Power BI y DAX** · Defino indicadores, compruebo los totales con SQL y diseño filtros para investigar diferencias.
-- **Git y GitHub** · Documento las fuentes, los cálculos y los pasos para reproducir cada análisis.
+Estas herramientas reúnen mi trabajo en datos, desarrollo web y aprendizaje. Para análisis de datos, mi foco práctico está en **SQL/MySQL, Excel, Power Query, Power BI y DAX**.
 
-<details>
-<summary><strong>Más tecnologías y herramientas</strong></summary>
+<!-- --- Lenguajes de programación --- -->
+**Lenguajes de programación y consulta**
 
-Complemento mi trabajo en datos con desarrollo frontend y backend.
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 
-- **Bases de datos y SQL** · PostgreSQL, SQL Server, BigQuery, SQLite, modelado relacional, subconsultas y agregaciones.
-- **Análisis y visualización** · NumPy, Jupyter, scikit-learn, Tableau y Looker Studio.
-- **Frontend** · JavaScript, TypeScript, HTML5, CSS3, Sass, Angular, React, Bootstrap y Vite.
-- **Backend** · Java, Spring Boot, Spring Data JPA, Python, FastAPI, Node.js y SQLAlchemy.
-- **Nube y herramientas** · Google Cloud, Vercel, Resend, VS Code, Maven y Notion.
+**Marcado y estilos**
 
-</details>
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css&logoColor=white)
+![Sass](https://img.shields.io/badge/Sass-CC6699?style=for-the-badge&logo=sass&logoColor=white)
 
-<details>
-<summary><strong>Actualmente aprendiendo</strong></summary>
+<br/>
 
-- **Snowflake y Microsoft Fabric** · Almacenamiento analítico, modelado y transformación de datos.
-- **Databricks y Apache Spark** · Procesamiento distribuido con PySpark y arquitectura Lakehouse.
-- **Ingeniería de datos** · Diseño de procesos ETL y ELT, orquestación y controles de calidad.
-- **IA generativa aplicada a datos** · Modelos de lenguaje y evaluación de sus respuestas.
+<!-- --- Análisis y manipulación de datos --- -->
+**Análisis y manipulación de datos**
 
-</details>
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
+![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white)
+![Power Query](https://img.shields.io/badge/Power%20Query-217346?style=for-the-badge&logoColor=white)
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
 
-<details>
-<summary><strong>Estadísticas de GitHub</strong></summary>
+<br/>
 
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Maxi-ING&amp;theme=tokyonight" width="47%" alt="Estadísticas de GitHub de Maxi-ING">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Maxi-ING&amp;theme=tokyonight" width="47%" alt="Lenguajes por repositorio">
-</p>
+<!-- --- Visualización y Business Intelligence --- -->
+**Visualización y BI**
 
-[Ver mis repositorios en GitHub](https://github.com/Maxi-ING?tab=repositories)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![DAX](https://img.shields.io/badge/DAX-F2C811?style=for-the-badge&logoColor=black)
+![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white)
+![Looker Studio](https://img.shields.io/badge/Looker_Studio-4285F4?style=for-the-badge&logo=looker&logoColor=white)
 
-</details>
+<br/>
 
-## Lo que comparto en Academy
+<!-- --- Bases de datos --- -->
+**Bases de datos**
 
-En [**Academy**](https://paginaweb-max.vercel.app/academy/) explico técnicas de análisis con ejemplos. Si quieres practicar, en mi [guía de SQL](https://github.com/Maxi-ING/CodigoSQL-Indicaciones) puedes avanzar desde tu primera consulta hasta el análisis de cohortes, o ir directo a las [consultas más usadas](https://github.com/Maxi-ING/CodigoSQL-Indicaciones/tree/main/04-mas-usados).
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![BigQuery](https://img.shields.io/badge/BigQuery-4285F4?style=for-the-badge&logo=googlebigquery&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
 
----
+<br/>
 
-<p align="center">
-  <strong>Gracias por visitar mi perfil</strong><br>
-  <a href="https://paginaweb-max.vercel.app/#certificaciones">Formación y certificados</a> ·
-  <a href="https://flower-jasmine-a3b.notion.site/Max-Huaman-Tocto-Data-Analyst-3bf711ab61248075a6bec2a8087d1862">Portafolio en Notion</a> ·
-  <a href="mailto:htmaximo3904@gmail.com">Escríbeme</a>
-</p>
+**Frontend**
+
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
+![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
+
+<br/>
+
+**Backend**
+
+![Java / Spring Boot](https://img.shields.io/badge/Java%20%2F%20Spring%20Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
+![Spring Data JPA](https://img.shields.io/badge/Spring%20Data%20JPA-6DB33F?style=for-the-badge&logo=spring&logoColor=white)
+![Python / FastAPI](https://img.shields.io/badge/Python%20%2F%20FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?style=for-the-badge&logo=sqlalchemy&logoColor=white)
+
+<br/>
+
+<!-- --- Nube y herramientas --- -->
+**Nube y herramientas**
+
+![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=google-cloud&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-0078D7?style=for-the-badge&logo=visual-studio-code&logoColor=white)
+![Maven](https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white)
+![Notion](https://img.shields.io/badge/Notion-000000?style=for-the-badge&logo=notion&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+![Resend](https://img.shields.io/badge/Resend-000000?style=for-the-badge&logo=resend&logoColor=white)
+
+<br/>
+
+## 📊 Estadísticas de GitHub
+
+<div align="center">
+
+<img
+  src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Maxi-ING&theme=tokyonight"
+  alt="Estadísticas de GitHub de Maxi-ING"
+  height="190"
+/>
+<img
+  src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Maxi-ING&theme=tokyonight"
+  alt="Lenguajes por repositorio de Maxi-ING"
+  height="190"
+/>
+
+<br/>
+
+<img
+  src="https://github-readme-streak-stats.herokuapp.com/?user=Maxi-ING&theme=tokyonight"
+  alt="Racha de contribuciones de Maxi-ING"
+  height="190"
+/>
+
+</div>
+
+<br/>
+
+## 🎓 Actualmente aprendiendo
+
+Como siguiente etapa de aprendizaje, exploro plataformas de datos e inteligencia artificial:
+
+- **Snowflake:** almacenamiento analítico, modelado y transformación de datos con SQL.
+- **Databricks y Apache Spark:** procesamiento distribuido, PySpark y arquitectura Lakehouse.
+- **Ingeniería de datos:** diseño de pipelines ETL/ELT, orquestación y controles de calidad.
+- **IA generativa aplicada a datos:** modelos de lenguaje y evaluación de respuestas.
+
+<br/>
+
+<div align="center">
+
+
+### Gracias por visitar mi perfil
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6366F1,100:0EA5E9&height=120&section=footer" alt="Pie de página del perfil de Max HT"/>
+</div>
+
