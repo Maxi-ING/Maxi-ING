@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1120 328" width="1120" height="328" role="img" aria-labelledby="title">
+  <title id="title">Max Huaman Tocto · Analista de datos y Business Intelligence · Lima, Perú</title>
+  <defs><linearGradient id="navy" x2="1" y2=".4"><stop offset="0.00" stop-color="#0a142a"/><stop offset="0.50" stop-color="#121e40"/><stop offset="1.00" stop-color="#111732"/></linearGradient><radialGradient id="halo"><stop stop-color="#3757d7"/><stop offset="1" stop-color="#3757d7" stop-opacity="0"/></radialGradient><radialGradient id="sea"><stop stop-color="#058e9d"/><stop offset="1" stop-color="#058e9d" stop-opacity="0"/></radialGradient><pattern id="points" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.1" fill="#b2ceff" opacity=".21"/></pattern><linearGradient id="aL" x1="0" y1="0" x2="0" y2="1"><stop offset="0.00" stop-color="#2867dd"/><stop offset="1.00" stop-color="#142e85"/></linearGradient><linearGradient id="aR" x1="0" y1="0" x2="0" y2="1"><stop offset="0.00" stop-color="#398aea"/><stop offset="1.00" stop-color="#081d51"/></linearGradient><linearGradient id="aT" x2=".8" y2="1"><stop offset="0.00" stop-color="#59e2ff"/><stop offset="1.00" stop-color="#398aea"/></linearGradient><linearGradient id="bL" x1="0" y1="0" x2="0" y2="1"><stop offset="0.00" stop-color="#7764f5"/><stop offset="1.00" stop-color="#4239a2"/></linearGradient><linearGradient id="bR" x1="0" y1="0" x2="0" y2="1"><stop offset="0.00" stop-color="#8e84ff"/><stop offset="1.00" stop-color="#212467"/></linearGradient><linearGradient id="bT" x2=".8" y2="1"><stop offset="0.00" stop-color="#b4c6ff"/><stop offset="1.00" stop-color="#8e84ff"/></linearGradient><linearGradient id="cL" x1="0" y1="0" x2="0" y2="1"><stop offset="0.00" stop-color="#16c9c4"/><stop offset="1.00" stop-color="#0982ab"/></linearGradient><linearGradient id="cR" x1="0" y1="0" x2="0" y2="1"><stop offset="0.00" stop-color="#55efd6"/><stop offset="1.00" stop-color="#08506f"/></linearGradient><linearGradient id="cT" x2=".8" y2="1"><stop offset="0.00" stop-color="#b7ffed"/><stop offset="1.00" stop-color="#55efd6"/></linearGradient><clipPath id="frame"><rect width="1120" height="328" rx="24"/></clipPath>
+    <g id="cross" fill="none" stroke="#acc6ff" stroke-width="1.6"><path d="M-5 0H5M0 -5V5"/></g>
+    <style>
+      text{font-family:Arial,Helvetica,sans-serif}
+      @media (prefers-reduced-motion:no-preference){
+        .pulse{animation:glow 5s ease-in-out infinite}
+        @keyframes glow{0%,100%{opacity:.22}50%{opacity:.8}}
+      }
+    </style></defs>
+  <g clip-path="url(#frame)">
+    <rect width="1120" height="328" fill="url(#navy)"/>
+    <ellipse cx="815" cy="245" rx="400" ry="278" fill="url(#halo)" opacity=".44"/>
+    <ellipse cx="1098" cy="30" rx="232" ry="205" fill="url(#sea)" opacity=".30"/>
+    <path fill="url(#points)" d="M660 0H1120V328H660z"/>
+    <g fill="none" stroke="#8fbcff" stroke-width="1" opacity=".20">
+      <path d="M624 50l520 -260M624 -190l520 260"/>
+      <path d="M624 90l520 -260M624 -150l520 260"/>
+      <path d="M624 130l520 -260M624 -110l520 260"/>
+      <path d="M624 170l520 -260M624 -70l520 260"/>
+      <path d="M624 210l520 -260M624 -30l520 260"/>
+      <path d="M624 250l520 -260M624 10l520 260"/>
+      <path d="M624 290l520 -260M624 50l520 260"/>
+      <path d="M624 330l520 -260M624 90l520 260"/>
+      <path d="M624 370l520 -260M624 130l520 260"/>
+      <path d="M624 410l520 -260M624 170l520 260"/>
+      <path d="M624 450l520 -260M624 210l520 260"/>
+      <path d="M624 490l520 -260M624 250l520 260"/>
+      <path d="M624 530l520 -260M624 290l520 260"/>
+      <path d="M624 570l520 -260M624 330l520 260"/>
+      <path d="M624 610l520 -260M624 370l520 260"/></g>
+    <g fill="#e5efff">
+      <path fill="#56e6d1" d="M53 77V64l8 -4v17zm13 0V55l8 -4v26zm13 0V46l8 -4v35z"/>
+      <text x="108" y="70" font-size="20" font-weight="700" letter-spacing="3" fill="#77efdb">MAX HT</text>
+      <path d="M244 52v20" stroke="#6880a5" stroke-width="2"/>
+      <text x="267" y="70" font-size="20" letter-spacing="2" fill="#bdcfe9">LIMA, PERÚ</text>
+      <text x="49" y="156" font-size="68" font-weight="700" letter-spacing="-2.6" fill="#ffffff">Max Huaman Tocto</text>
+      <text x="52" y="203" font-size="31" fill="#d5e2ff" letter-spacing="-.5">Analista de datos · Business Intelligence</text>
+      <g font-size="24" font-weight="bold" fill="#80f3df">
+        <text x="54" y="272">SQL</text><text x="152" y="272">Power BI</text><text x="307" y="272">Excel</text><text x="423" y="272">Python</text>
+        <path stroke="#819fc5" stroke-width="2" d="M130 252l-9 22M284 252l-9 22M399 252l-9 22"/>
+      </g>
+    </g>
+    <g opacity=".75">
+      <use xlink:href="#cross" x="730" y="38"/><use xlink:href="#cross" x="1072" y="179"/>
+      <use xlink:href="#cross" x="672" y="224"/><use xlink:href="#cross" x="930" y="292"/>
+    </g>
+    <g stroke-linejoin="round">
+      <g transform="translate(770 137)">
+        <path d="M-28 0l28 14v36l-28 -14z" fill="url(#aL)"/>
+        <path d="M28 0L0 14v36l28 -14z" fill="url(#aR)"/>
+        <path d="M-28 0L0 -14L28 0L0 14z" fill="url(#aT)" stroke="#e3fcff" stroke-opacity=".55"/>
+      </g>
+      <g transform="translate(835 100)">
+        <path d="M-28 0l28 14v54l-28 -14z" fill="url(#bL)"/>
+        <path d="M28 0L0 14v54l28 -14z" fill="url(#bR)"/>
+        <path d="M-28 0L0 -14L28 0L0 14z" fill="url(#bT)" stroke="#e3fcff" stroke-opacity=".55"/>
+      </g>
+      <g transform="translate(900 85)">
+        <path d="M-28 0l28 14v42l-28 -14z" fill="url(#cL)"/>
+        <path d="M28 0L0 14v42l28 -14z" fill="url(#cR)"/>
+        <path d="M-28 0L0 -14L28 0L0 14z" fill="url(#cT)" stroke="#e3fcff" stroke-opacity=".55"/>
+      </g>
+      <g transform="translate(965 65)">
+        <path d="M-28 0l28 14v30l-28 -14z" fill="url(#aL)"/>
+        <path d="M28 0L0 14v30l28 -14z" fill="url(#aR)"/>
+        <path d="M-28 0L0 -14L28 0L0 14z" fill="url(#aT)" stroke="#e3fcff" stroke-opacity=".55"/>
+      </g>
+      <g transform="translate(770 175)">
+        <path d="M-28 0l28 14v63l-28 -14z" fill="url(#bL)"/>
+        <path d="M28 0L0 14v63l28 -14z" fill="url(#bR)"/>
+        <path d="M-28 0L0 -14L28 0L0 14z" fill="url(#bT)" stroke="#e3fcff" stroke-opacity=".55"/>
+      </g>
+      <g transform="translate(835 110)">
+        <path d="M-28 0l28 14v96l-28 -14z" fill="url(#aL)"/>
+        <path d="M28 0L0 14v96l28 -14z" fill="url(#aR)"/>
+        <path d="M-28 0L0 -14L28 0L0 14z" fill="url(#aT)" stroke="#e3fcff" stroke-opacity=".55"/>
+      </g>
+      <g transform="translate(900 131)">
+        <path d="M-28 0l28 14v43l-28 -14z" fill="url(#bL)"/>
+        <path d="M28 0L0 14v43l28 -14z" fill="url(#bR)"/>
+        <path d="M-28 0L0 -14L28 0L0 14z" fill="url(#bT)" stroke="#e3fcff" stroke-opacity=".55"/>
+      </g>
+      <g transform="translate(965 59)">
+        <path d="M-28 0l28 14v83l-28 -14z" fill="url(#cL)"/>
+        <path d="M28 0L0 14v83l28 -14z" fill="url(#cR)"/>
+        <path d="M-28 0L0 -14L28 0L0 14z" fill="url(#cT)" stroke="#e3fcff" stroke-opacity=".55"/>
+      </g>
+      <g transform="translate(1030 124)">
+        <path d="M-28 0l28 14v50l-28 -14z" fill="url(#aL)"/>
+        <path d="M28 0L0 14v50l28 -14z" fill="url(#aR)"/>
+        <path d="M-28 0L0 -14L28 0L0 14z" fill="url(#aT)" stroke="#e3fcff" stroke-opacity=".55"/>
+      </g>
+      <g transform="translate(835 232)">
+        <path d="M-28 0l28 14v38l-28 -14z" fill="url(#aL)"/>
+        <path d="M28 0L0 14v38l28 -14z" fill="url(#aR)"/>
+        <path d="M-28 0L0 -14L28 0L0 14z" fill="url(#aT)" stroke="#e3fcff" stroke-opacity=".55"/>
+      </g>
+      <g transform="translate(900 162)">
+        <path d="M-28 0l28 14v76l-28 -14z" fill="url(#cL)"/>
+        <path d="M28 0L0 14v76l28 -14z" fill="url(#cR)"/>
+        <path d="M-28 0L0 -14L28 0L0 14z" fill="url(#cT)" stroke="#e3fcff" stroke-opacity=".55"/>
+      </g>
+      <g transform="translate(965 176)">
+        <path d="M-28 0l28 14v30l-28 -14z" fill="url(#bL)"/>
+        <path d="M28 0L0 14v30l28 -14z" fill="url(#bR)"/>
+        <path d="M-28 0L0 -14L28 0L0 14z" fill="url(#bT)" stroke="#e3fcff" stroke-opacity=".55"/>
+      </g>
+    </g>
+    <path d="M691 186L770 132L835 54L900 77L1009 25" fill="none" stroke="#e5fff9" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round"/>
+    <g stroke="#ecfffc" fill="#152948" stroke-width="3"><circle cx="691" cy="186" r="5.7"/><circle cx="770" cy="132" r="5.7"/><circle cx="835" cy="54" r="5.7"/><circle cx="900" cy="77" r="5.7"/><circle cx="1009" cy="25" r="5.7"/></g>
+    <circle class="pulse" cx="1009" cy="25" r="15" stroke="#8bfbe4" stroke-width="2" fill="none"/>
+  </g>
+</svg>
