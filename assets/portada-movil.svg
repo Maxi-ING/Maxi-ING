@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 740 350" width="740" height="350" role="img" aria-labelledby="title">
+  <title id="title">Max Huaman Tocto · Analista de datos y Business Intelligence · Lima, Perú</title>
+  <defs><linearGradient id="navy" x2="1" y2=".4"><stop offset="0.00" stop-color="#0a142a"/><stop offset="0.50" stop-color="#121e40"/><stop offset="1.00" stop-color="#111732"/></linearGradient><radialGradient id="halo"><stop stop-color="#3757d7"/><stop offset="1" stop-color="#3757d7" stop-opacity="0"/></radialGradient><radialGradient id="sea"><stop stop-color="#058e9d"/><stop offset="1" stop-color="#058e9d" stop-opacity="0"/></radialGradient><pattern id="points" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.1" fill="#b2ceff" opacity=".21"/></pattern><linearGradient id="aL" x1="0" y1="0" x2="0" y2="1"><stop offset="0.00" stop-color="#2867dd"/><stop offset="1.00" stop-color="#142e85"/></linearGradient><linearGradient id="aR" x1="0" y1="0" x2="0" y2="1"><stop offset="0.00" stop-color="#398aea"/><stop offset="1.00" stop-color="#081d51"/></linearGradient><linearGradient id="aT" x2=".8" y2="1"><stop offset="0.00" stop-color="#59e2ff"/><stop offset="1.00" stop-color="#398aea"/></linearGradient><linearGradient id="bL" x1="0" y1="0" x2="0" y2="1"><stop offset="0.00" stop-color="#7764f5"/><stop offset="1.00" stop-color="#4239a2"/></linearGradient><linearGradient id="bR" x1="0" y1="0" x2="0" y2="1"><stop offset="0.00" stop-color="#8e84ff"/><stop offset="1.00" stop-color="#212467"/></linearGradient><linearGradient id="bT" x2=".8" y2="1"><stop offset="0.00" stop-color="#b4c6ff"/><stop offset="1.00" stop-color="#8e84ff"/></linearGradient><linearGradient id="cL" x1="0" y1="0" x2="0" y2="1"><stop offset="0.00" stop-color="#16c9c4"/><stop offset="1.00" stop-color="#0982ab"/></linearGradient><linearGradient id="cR" x1="0" y1="0" x2="0" y2="1"><stop offset="0.00" stop-color="#55efd6"/><stop offset="1.00" stop-color="#08506f"/></linearGradient><linearGradient id="cT" x2=".8" y2="1"><stop offset="0.00" stop-color="#b7ffed"/><stop offset="1.00" stop-color="#55efd6"/></linearGradient><clipPath id="frame"><rect width="740" height="350" rx="24"/></clipPath>
+    <g id="cross" fill="none" stroke="#acc6ff" stroke-width="1.6"><path d="M-5 0H5M0 -5V5"/></g>
+    <style>
+      text{font-family:Arial,Helvetica,sans-serif}
+      @media (prefers-reduced-motion:no-preference){
+        .pulse{animation:glow 5s ease-in-out infinite}
+        @keyframes glow{0%,100%{opacity:.22}50%{opacity:.8}}
+      }
+    </style></defs>
+  <g clip-path="url(#frame)">
+    <rect width="740" height="350" fill="url(#navy)"/>
+    <ellipse cx="570" cy="245" rx="400" ry="278" fill="url(#halo)" opacity=".44"/>
+    <ellipse cx="770" cy="30" rx="232" ry="205" fill="url(#sea)" opacity=".30"/>
+    <path fill="url(#points)" d="M460 0H1120V328H660z"/>
+    <g fill="none" stroke="#8fbcff" stroke-width="1" opacity=".20">
+      <path d="M464 50l520 -260M464 -190l520 260"/>
+      <path d="M464 90l520 -260M464 -150l520 260"/>
+      <path d="M464 130l520 -260M464 -110l520 260"/>
+      <path d="M464 170l520 -260M464 -70l520 260"/>
+      <path d="M464 210l520 -260M464 -30l520 260"/>
+      <path d="M464 250l520 -260M464 10l520 260"/>
+      <path d="M464 290l520 -260M464 50l520 260"/>
+      <path d="M464 330l520 -260M464 90l520 260"/>
+      <path d="M464 370l520 -260M464 130l520 260"/>
+      <path d="M464 410l520 -260M464 170l520 260"/>
+      <path d="M464 450l520 -260M464 210l520 260"/>
+      <path d="M464 490l520 -260M464 250l520 260"/>
+      <path d="M464 530l520 -260M464 290l520 260"/>
+      <path d="M464 570l520 -260M464 330l520 260"/>
+      <path d="M464 610l520 -260M464 370l520 260"/></g>
+
+    <g transform="translate(-65 12) scale(.74)">    <g opacity=".75">
+      <use xlink:href="#cross" x="730" y="38"/><use xlink:href="#cross" x="1072" y="179"/>
+      <use xlink:href="#cross" x="672" y="224"/><use xlink:href="#cross" x="930" y="292"/>
+    </g>
+    <g stroke-linejoin="round">
+      <g transform="translate(770 137)">
+        <path d="M-28 0l28 14v36l-28 -14z" fill="url(#aL)"/>
+        <path d="M28 0L0 14v36l28 -14z" fill="url(#aR)"/>
+        <path d="M-28 0L0 -14L28 0L0 14z" fill="url(#aT)" stroke="#e3fcff" stroke-opacity=".55"/>
+      </g>
+      <g transform="translate(835 100)">
+        <path d="M-28 0l28 14v54l-28 -14z" fill="url(#bL)"/>
+        <path d="M28 0L0 14v54l28 -14z" fill="url(#bR)"/>
+        <path d="M-28 0L0 -14L28 0L0 14z" fill="url(#bT)" stroke="#e3fcff" stroke-opacity=".55"/>
+      </g>
+      <g transform="translate(900 85)">
+        <path d="M-28 0l28 14v42l-28 -14z" fill="url(#cL)"/>
+        <path d="M28 0L0 14v42l28 -14z" fill="url(#cR)"/>
+        <path d="M-28 0L0 -14L28 0L0 14z" fill="url(#cT)" stroke="#e3fcff" stroke-opacity=".55"/>
+      </g>
+      <g transform="translate(965 65)">
+        <path d="M-28 0l28 14v30l-28 -14z" fill="url(#aL)"/>
+        <path d="M28 0L0 14v30l28 -14z" fill="url(#aR)"/>
+        <path d="M-28 0L0 -14L28 0L0 14z" fill="url(#aT)" stroke="#e3fcff" stroke-opacity=".55"/>
+      </g>
+      <g transform="translate(770 175)">
+        <path d="M-28 0l28 14v63l-28 -14z" fill="url(#bL)"/>
+        <path d="M28 0L0 14v63l28 -14z" fill="url(#bR)"/>
+        <path d="M-28 0L0 -14L28 0L0 14z" fill="url(#bT)" stroke="#e3fcff" stroke-opacity=".55"/>
+      </g>
+      <g transform="translate(835 110)">
+        <path d="M-28 0l28 14v96l-28 -14z" fill="url(#aL)"/>
+        <path d="M28 0L0 14v96l28 -14z" fill="url(#aR)"/>
+        <path d="M-28 0L0 -14L28 0L0 14z" fill="url(#aT)" stroke="#e3fcff" stroke-opacity=".55"/>
+      </g>
+      <g transform="translate(900 131)">
+        <path d="M-28 0l28 14v43l-28 -14z" fill="url(#bL)"/>
+        <path d="M28 0L0 14v43l28 -14z" fill="url(#bR)"/>
+        <path d="M-28 0L0 -14L28 0L0 14z" fill="url(#bT)" stroke="#e3fcff" stroke-opacity=".55"/>
+      </g>
+      <g transform="translate(965 59)">
+        <path d="M-28 0l28 14v83l-28 -14z" fill="url(#cL)"/>
+        <path d="M28 0L0 14v83l28 -14z" fill="url(#cR)"/>
+        <path d="M-28 0L0 -14L28 0L0 14z" fill="url(#cT)" stroke="#e3fcff" stroke-opacity=".55"/>
+      </g>
+      <g transform="translate(1030 124)">
+        <path d="M-28 0l28 14v50l-28 -14z" fill="url(#aL)"/>
+        <path d="M28 0L0 14v50l28 -14z" fill="url(#aR)"/>
+        <path d="M-28 0L0 -14L28 0L0 14z" fill="url(#aT)" stroke="#e3fcff" stroke-opacity=".55"/>
+      </g>
+      <g transform="translate(835 232)">
+        <path d="M-28 0l28 14v38l-28 -14z" fill="url(#aL)"/>
+        <path d="M28 0L0 14v38l28 -14z" fill="url(#aR)"/>
+        <path d="M-28 0L0 -14L28 0L0 14z" fill="url(#aT)" stroke="#e3fcff" stroke-opacity=".55"/>
+      </g>
+      <g transform="translate(900 162)">
+        <path d="M-28 0l28 14v76l-28 -14z" fill="url(#cL)"/>
+        <path d="M28 0L0 14v76l28 -14z" fill="url(#cR)"/>
+        <path d="M-28 0L0 -14L28 0L0 14z" fill="url(#cT)" stroke="#e3fcff" stroke-opacity=".55"/>
+      </g>
+      <g transform="translate(965 176)">
+        <path d="M-28 0l28 14v30l-28 -14z" fill="url(#bL)"/>
+        <path d="M28 0L0 14v30l28 -14z" fill="url(#bR)"/>
+        <path d="M-28 0L0 -14L28 0L0 14z" fill="url(#bT)" stroke="#e3fcff" stroke-opacity=".55"/>
+      </g>
+    </g>
+    <path d="M691 186L770 132L835 54L900 77L1009 25" fill="none" stroke="#e5fff9" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round"/>
+    <g stroke="#ecfffc" fill="#152948" stroke-width="3"><circle cx="691" cy="186" r="5.7"/><circle cx="770" cy="132" r="5.7"/><circle cx="835" cy="54" r="5.7"/><circle cx="900" cy="77" r="5.7"/><circle cx="1009" cy="25" r="5.7"/></g>
+    <circle class="pulse" cx="1009" cy="25" r="15" stroke="#8bfbe4" stroke-width="2" fill="none"/>
+
+    </g>
+    <g font-weight="bold" fill="#f6faff">
+      <text x="33" y="59" font-size="24" letter-spacing="3" fill="#77efdb">MAX HT  ·  LIMA, PERÚ</text>
+      <text x="30" y="135" font-size="63" letter-spacing="-2">Max Huaman</text>
+      <text x="30" y="197" font-size="63" letter-spacing="-2">Tocto</text>
+      <text x="33" y="259" font-size="34" fill="#d5e2ff" font-weight="400">Analista de datos · Business Intelligence</text>
+      <text x="33" y="311" font-size="28" fill="#80f3df">SQL  /  Power BI  /  Excel  /  Python</text>
+    </g>
+  </g>
+</svg>
