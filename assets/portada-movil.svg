@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 740 350" width="740" height="350" role="img" aria-labelledby="title">
-  <title id="title">Max Huaman Tocto · Analista de datos y Business Intelligence · Lima, Perú</title>
+  <title id="title">Max Huaman Tocto · Analista de Datos | Business Intelligence · Lima, Perú</title>
   <defs><linearGradient id="navy" x2="1" y2=".4"><stop offset="0.00" stop-color="#0a142a"/><stop offset="0.50" stop-color="#121e40"/><stop offset="1.00" stop-color="#111732"/></linearGradient><radialGradient id="halo"><stop stop-color="#3757d7"/><stop offset="1" stop-color="#3757d7" stop-opacity="0"/></radialGradient><radialGradient id="sea"><stop stop-color="#058e9d"/><stop offset="1" stop-color="#058e9d" stop-opacity="0"/></radialGradient><pattern id="points" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.1" fill="#b2ceff" opacity=".21"/></pattern><linearGradient id="aL" x1="0" y1="0" x2="0" y2="1"><stop offset="0.00" stop-color="#2867dd"/><stop offset="1.00" stop-color="#142e85"/></linearGradient><linearGradient id="aR" x1="0" y1="0" x2="0" y2="1"><stop offset="0.00" stop-color="#398aea"/><stop offset="1.00" stop-color="#081d51"/></linearGradient><linearGradient id="aT" x2=".8" y2="1"><stop offset="0.00" stop-color="#59e2ff"/><stop offset="1.00" stop-color="#398aea"/></linearGradient><linearGradient id="bL" x1="0" y1="0" x2="0" y2="1"><stop offset="0.00" stop-color="#7764f5"/><stop offset="1.00" stop-color="#4239a2"/></linearGradient><linearGradient id="bR" x1="0" y1="0" x2="0" y2="1"><stop offset="0.00" stop-color="#8e84ff"/><stop offset="1.00" stop-color="#212467"/></linearGradient><linearGradient id="bT" x2=".8" y2="1"><stop offset="0.00" stop-color="#b4c6ff"/><stop offset="1.00" stop-color="#8e84ff"/></linearGradient><linearGradient id="cL" x1="0" y1="0" x2="0" y2="1"><stop offset="0.00" stop-color="#16c9c4"/><stop offset="1.00" stop-color="#0982ab"/></linearGradient><linearGradient id="cR" x1="0" y1="0" x2="0" y2="1"><stop offset="0.00" stop-color="#55efd6"/><stop offset="1.00" stop-color="#08506f"/></linearGradient><linearGradient id="cT" x2=".8" y2="1"><stop offset="0.00" stop-color="#b7ffed"/><stop offset="1.00" stop-color="#55efd6"/></linearGradient><clipPath id="frame"><rect width="740" height="350" rx="24"/></clipPath>
     <g id="cross" fill="none" stroke="#acc6ff" stroke-width="1.6"><path d="M-5 0H5M0 -5V5"/></g>
     <style>
@@ -106,7 +106,7 @@
       <text x="33" y="59" font-size="24" letter-spacing="3" fill="#77efdb">MAX HT  ·  LIMA, PERÚ</text>
       <text x="30" y="135" font-size="63" letter-spacing="-2">Max Huaman</text>
       <text x="30" y="197" font-size="63" letter-spacing="-2">Tocto</text>
-      <text x="33" y="259" font-size="34" fill="#d5e2ff" font-weight="400">Analista de datos · Business Intelligence</text>
+      <text x="33" y="259" font-size="34" fill="#d5e2ff" font-weight="400">Analista de Datos | Business Intelligence</text>
       <text x="33" y="311" font-size="28" fill="#80f3df">SQL  /  Power BI  /  Excel  /  Python</text>
     </g>
   </g>
