@@ -5,10 +5,10 @@
 
 <picture>
   <source media="(max-width: 600px)" srcset="./assets/portada-movil.svg">
-  <img src="./assets/portada.svg" width="100%" alt="Max Huaman Tocto · Analista de datos y Business Intelligence en Lima, Perú · SQL, Power BI, Excel y Python">
+  <img src="./assets/portada.svg" width="100%" alt="Max Huaman Tocto · Analista de Datos | Business Intelligence en Lima, Perú · SQL, Power BI, Excel y Python">
 </picture>
 
-<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=500&pause=1000&color=6366F1&center=true&vCenter=true&width=650&lines=Transformando+datos+en+decisiones;SQL+%7C+Excel+%7C+Power+Query+%7C+Power+BI;Siempre+aprendiendo+algo+nuevo" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=500&pause=1000&color=6366F1&center=true&vCenter=true&width=650&lines=Transformando+datos+en+decisiones;SQL+%7C+Python+%7C+Excel+%7C+Power+Query+%7C+Power+BI;Siempre+aprendiendo+algo+nuevo" alt="Typing SVG" />
 
 <br/>
 
@@ -22,13 +22,13 @@
 
 ## 👤 Sobre mí
 
-Tengo formación en **Ingeniería de Sistemas e Informática**, con enfoque en análisis de datos y Business Intelligence. Desarrollo proyectos con **SQL, Excel, Power Query y Power BI** para preparar información, analizar ventas y comunicar hallazgos de negocio.
+Soy estudiante de **Ingeniería de Sistemas e Informática** en la Universidad Tecnológica del Perú (UTP). Uso **SQL, Python, Excel, Power Query y Power BI** para explicar diferencias de ventas, analizar hábitos de compra y comunicar resultados.
 
 - 📊 **Preparación de datos:** limpieza, validación y transformación con Excel y Power Query.
 - 🔎 **Análisis:** consultas SQL para comparar resultados e identificar hallazgos relevantes.
 - 📈 **Comunicación:** dashboards con Power BI y DAX, acompañados de explicaciones sobre qué encontré y qué conviene revisar.
 - 💻 Complemento mi enfoque en datos con desarrollo **backend y frontend**.
-- 💼 Busco prácticas o una posición inicial como **Analista de Datos**.
+- 💼 Busco prácticas preprofesionales o una posición junior en **análisis de datos y Business Intelligence**.
 
 **Habilidades aplicadas en mis proyectos de datos**
 
@@ -37,7 +37,7 @@ Tengo formación en **Ingeniería de Sistemas e Informática**, con enfoque en a
 - **Power BI y DAX:** dashboards e indicadores clave de rendimiento (KPIs).
 - **Git y GitHub:** organización del código y documentación de los proyectos.
 
-**Conocimientos complementarios:** Python, SQL Server, PostgreSQL y Tableau. Las tecnologías de desarrollo web complementan mi formación en sistemas.
+- **Python:** segmentación de clientes y análisis de recompra con pandas y scikit-learn.
 
 <br/>
 
@@ -47,16 +47,16 @@ Proyectos que muestran cómo preparo datos, respondo preguntas de negocio y pres
 
 | Proyecto | Qué aporta | Tecnologías |
 | --- | --- | --- |
-| **[NexaMart — Análisis comercial](https://github.com/Maxi-ING/Project-Nexamart)** | Diez consultas SQL para comparar tiendas, productos y vendedores, con respuestas comerciales y un dashboard para explorar decisiones. | SQL · MySQL · Power BI · DAX |
+| **[NexaMart – Análisis comercial](https://github.com/Maxi-ING/Project-Nexamart)** | Diez consultas SQL para comparar tiendas, productos y vendedores, con respuestas comerciales y un dashboard para explorar decisiones. | SQL · MySQL · Power BI · DAX |
+| **[Segmentación de clientes](https://github.com/Maxi-ING/ClasificacionClientes)** | Agrupé a 4.335 clientes según sus compras y comparé la recompra a 90 días. El 34 % concentró el 82,1 % de las ventas brutas. | Python · pandas · scikit-learn · Streamlit |
 | **[ETL y calidad de datos de ventas](https://github.com/Maxi-ING/Proyect-ETL-VENTAS)** | Preparación de **12.575 transacciones**: **11.971 ventas válidas** y **604 casos para revisión**, mediante reglas de limpieza reproducibles. | Excel · Power Query · M |
 | **[Dashboard comercial y control de ventas](https://github.com/Maxi-ING/Dashboard-comercial)** | Seguimiento de **240 pedidos**, con indicadores y comparaciones por categoría, región, método de pago y mes. | Power BI · DAX · MySQL |
-<!-- --- **[Segmentación de clientes con Python](https://github.com/Maxi-ING/ClasificacionClientes/tree/dev)** | Análisis de **4.335 clientes**: el **34 % concentra el 82,1 % de las ventas brutas**, con segmentos y recomendaciones de recompra y fidelización. | Python · pandas · scikit-learn · Streamlit | --- -->
 
 <br/>
 
 ## 🧰 Tecnologías y herramientas
 
-Estas herramientas reúnen mi trabajo en datos, desarrollo web y aprendizaje. Para análisis de datos, mi foco práctico está en **SQL/MySQL, Excel, Power Query, Power BI y DAX**.
+Organizo las herramientas por su función en el análisis de datos y el desarrollo de software.
 
 <!-- --- Lenguajes de programación --- -->
 **Lenguajes de programación y consulta**
@@ -167,9 +167,7 @@ Estas herramientas reúnen mi trabajo en datos, desarrollo web y aprendizaje. Pa
 
 <br/>
 
-## 🎓 Actualmente aprendiendo
-
-Como siguiente etapa de aprendizaje, exploro plataformas de datos e inteligencia artificial:
+## 🎓 Plataformas y temas de estudio
 
 - **Snowflake:** almacenamiento analítico, modelado y transformación de datos con SQL.
 - **Databricks y Apache Spark:** procesamiento distribuido, PySpark y arquitectura Lakehouse.
@@ -183,6 +181,6 @@ Como siguiente etapa de aprendizaje, exploro plataformas de datos e inteligencia
 
 ### Gracias por visitar mi perfil
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6366F1,100:0EA5E9&height=120&section=footer" alt="Pie de página del perfil de Max HT"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6366F1,100:0EA5E9&height=120&section=footer" alt="Pie de página del perfil de Max Huaman Tocto"/>
 </div>
 
